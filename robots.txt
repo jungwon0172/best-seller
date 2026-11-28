@@ -31,4 +31,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://PLACEHOLDER-DOMAIN.vercel.app/sitemap.xml
+Sitemap: https://best-seller-zeta.vercel.app/sitemap.xml

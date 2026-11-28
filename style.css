@@ -191,3 +191,20 @@ h1, h2 { font-family: var(--serif); font-weight: 900; color: var(--ink); margin:
 .faq-item:last-child { border-bottom: 1px solid var(--line); }
 .faq-item h3 { font-family: var(--serif); font-size: 16px; font-weight: 700; margin: 0 0 6px; }
 .faq-item p { font-size: 14.5px; color: var(--ink-soft); margin: 0; }
+
+/* --- SEO 추가 --- */
+.related-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.related-list a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}
+.related-list a:hover{border-color:var(--accent)}
+.rel-year{font-weight:700}
+.rel-sub{font-size:.85rem;color:var(--ink-soft)}
+.footer-years{display:flex;flex-wrap:wrap;gap:6px 14px;padding:14px 0;border-top:1px solid var(--line);font-size:.85rem}
+.footer-years a{color:inherit;text-decoration:none;opacity:.85}
+.footer-years a:hover{text-decoration:underline}
+.fy-label{opacity:.6}
+.notes{padding-left:1.2em;line-height:1.7}
+.h1-sub{display:block;font-size:.5em;font-weight:500;color:var(--ink-soft);margin-top:6px}
+.trend-h1{font-size:clamp(1.6rem,5vw,2.4rem)}
+.data-table td.num,.data-table th.num{text-align:center;font-variant-numeric:tabular-nums}
+.data-table td.bar{background:linear-gradient(90deg,rgba(226,71,47,.22) var(--p,0%),transparent var(--p,0%))}
+.notfound{text-align:left}
