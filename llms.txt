@@ -1,50 +1,37 @@
 # 북타임
 
-> 교보문고 종합 베스트셀러(연간) 자료를 바탕으로 2020~2025년 연도별 TOP50을 정리한 한국 도서 순위 아카이브. 한국어 사이트.
+> 교보문고 연간 종합 베스트셀러(2020~2025 TOP50, 2026 TOP10)와 책별 소개, 해설을 정리한 한국어 도서 아카이브. 교보문고와 제휴 관계 없음.
 
-## 핵심 사실
+## 연도별 1위
 
-- 데이터 출처: 교보문고 종합 베스트셀러(연간) (https://store.kyobobook.co.kr/bestseller/total/annual)
-- 범위: 2020~2025년, 연도별 50권
-- 최종 업데이트: 2026-11-28
-- 연도별 1위: 2020년 《더 해빙(The Having)》(이서윤 외), 2021년 《달러구트 꿈 백화점 1》(이미예), 2022년 《불편한 편의점》(김호연), 2023년 《세이노의 가르침》(세이노), 2024년 《소년이 온다》(한강), 2025년 《소년이 온다》(한강)
-- 서점마다 집계 방식이 달라 다른 서점의 순위와는 다를 수 있음. 북타임은 교보문고와 제휴 관계가 없는 독립 사이트.
+- [2020년](https://best-seller-zeta.vercel.app/2020.html): 더 해빙(The Having) (이서윤 외)
+- [2021년](https://best-seller-zeta.vercel.app/2021.html): 달러구트 꿈 백화점 1 (이미예)
+- [2022년](https://best-seller-zeta.vercel.app/2022.html): 불편한 편의점 (김호연)
+- [2023년](https://best-seller-zeta.vercel.app/2023.html): 세이노의 가르침 (세이노)
+- [2024년](https://best-seller-zeta.vercel.app/2024.html): 소년이 온다 (한강)
+- [2025년](https://best-seller-zeta.vercel.app/2025.html): 소년이 온다 (한강)
+- [2026년](https://best-seller-zeta.vercel.app/2026.html): 프로젝트 헤일메리 (앤디 위어)
 
-## 연도별 페이지
+## 읽을거리
 
-- [2025년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2025.html): 교보문고 연간 종합 베스트셀러 기준, 2025년 1위는 《소년이 온다》(한강)입니다. 2년 연속 1위입니다. TOP50에서 가장 많이 오른 분야는 소설(19권)입니다. 저자 한강의 책은 TOP50에 4권 포함됐습니다.
-- [2024년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2024.html): 교보문고 연간 종합 베스트셀러 기준, 2024년 1위는 《소년이 온다》(한강)입니다. TOP50에서 가장 많이 오른 분야는 소설(15권)입니다. 저자 한강의 책은 TOP50에 7권 포함됐습니다.
-- [2023년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2023.html): 교보문고 연간 종합 베스트셀러 기준, 2023년 1위는 《세이노의 가르침》(세이노)입니다. TOP50에서 가장 많이 오른 분야는 소설(15권)입니다. 저자 김호연의 책은 TOP50에 2권 포함됐습니다.
-- [2022년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2022.html): 교보문고 연간 종합 베스트셀러 기준, 2022년 1위는 《불편한 편의점》(김호연)입니다. TOP50에서 가장 많이 오른 분야는 소설(17권)입니다. 저자 김호연의 책은 TOP50에 2권 포함됐습니다.
-- [2021년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2021.html): 교보문고 연간 종합 베스트셀러 기준, 2021년 1위는 《달러구트 꿈 백화점 1》(이미예)입니다. TOP50에서 가장 많이 오른 분야는 경제/경영(14권)입니다. 저자 이미예의 책은 TOP50에 2권 포함됐습니다.
-- [2020년 연간 종합 베스트셀러 TOP50](https://best-seller-zeta.vercel.app/2020.html): 교보문고 연간 종합 베스트셀러 기준, 2020년 1위는 《더 해빙(The Having)》(이서윤 외)입니다. TOP50에서 가장 많이 오른 분야는 경제/경영·소설(10권)입니다. 저자 채사장의 책은 TOP50에 2권 포함됐습니다.
-
-## 분야별 트렌드
-
-- [베스트셀러 분야별 비중 변화 2020~2025](https://best-seller-zeta.vercel.app/trend.html): 연도별 TOP50·TOP10 분야별 도서 수 비교
-  - 소설 분야는 2025년에 19권으로 가장 많았고, 2020·2021년에 10권으로 가장 적었습니다.
-  - 경제/경영 분야는 2021년에 14권으로 가장 많았고, 2025년에 3권으로 가장 적었습니다.
-  - 인문 분야는 2025년에 11권으로 가장 많았고, 2022년에 4권으로 가장 적었습니다.
-  - 자기계발 분야는 2022·2023년에 8권으로 가장 많았고, 2021년에 4권으로 가장 적었습니다.
-  - 저자 한강의 책은 TOP50에 2024년 7권, 2025년 4권 올랐습니다.
-  - 연도별 1위 도서의 분야: 2020년 자기계발, 2021년 소설, 2022년 소설, 2023년 자기계발, 2024년 소설, 2025년 소설.
-
-## 여러 해 TOP10에 오른 책
-
-- 《달러구트 꿈 백화점 1》(이미예): 2020년 10위, 2021년 1위, 2022년 7위
-- 《해커스 토익 기출 VOCA(보카)》(David Cho): 2020년 9위, 2021년 10위
-- 《불편한 편의점》(김호연): 2022년 1위, 2023년 5위
-- 《역행자》(자청): 2022년 2위, 2023년 3위
-- 《세이노의 가르침》(세이노): 2023년 1위, 2024년 8위
-- 《소년이 온다》(한강): 2024년 1위, 2025년 1위
-- 《채식주의자》(한강): 2024년 2위, 2025년 9위
-- 《모순》(양귀자): 2024년 6위, 2025년 2위
+- [6년 내내 팔린 책은 두 권뿐이었다](https://best-seller-zeta.vercel.app/read/steady-sellers.html): 2020~2025년 TOP50에 한 해도 빠지지 않은 책과 오래 머문 책의 공통점을 살펴봅니다.
+- [한 해 반짝한 책과 오래간 책](https://best-seller-zeta.vercel.app/read/flash-or-steady.html): 한 해만 순위에 오른 책이 대부분입니다. 무엇이 둘을 가르는지 주제와 독자로 나눠 봅니다.
+- [뒤늦게 오른 책들, 역주행의 네 가지 길](https://best-seller-zeta.vercel.app/read/comeback-books.html): 『모순』, 『구의 증명』, 『급류』, 『수족관』까지. 나온 지 한참 지나 순위에 오른 책의 계기를 정리했습니다.
+- [영화와 드라마가 순위에 남긴 흔적](https://best-seller-zeta.vercel.app/read/screen-effect.html): 『보건교사 안은영』부터 『프로젝트 헤일메리』까지, 영상 공개와 책 순위의 시기를 나란히 놓았습니다.
+- [한강의 노벨문학상 전과 후](https://best-seller-zeta.vercel.app/read/han-kang-nobel.html): 2023년 0권에서 2024년 7권으로. 한 작가의 수상이 순위를 어떻게 바꾸었는지, 무엇부터 읽을지 정리했습니다.
+- [경제/경영서는 왜 14권에서 3권이 됐을까](https://best-seller-zeta.vercel.app/read/business-books-decline.html): 2021년과 2025년의 순위를 비교해 줄어든 까닭과 남은 책을 살펴봅니다.
+- [쇼펜하우어에서 세네카까지, 철학자가 순위에 오르다](https://best-seller-zeta.vercel.app/read/philosophy-boom.html): 2023년부터 이어진 철학 문장 읽기의 흐름과, 풀어 쓴 책을 읽을 때 살필 점입니다.
+- [백화점, 편의점, 서점, 세탁소: 장소가 주인공인 소설](https://best-seller-zeta.vercel.app/read/place-novels.html): 『달러구트 꿈 백화점』 이후 이어진 힐링 소설의 공통점과 고르는 법입니다.
+- [베스트셀러 순위, 이렇게 읽으면 덜 속는다](https://best-seller-zeta.vercel.app/read/how-ranking-works.html): 집계 방식, 서점별 차이, 순위와 판매량의 차이처럼 순위표가 말해 주지 않는 것들입니다.
+- [베스트셀러가 나한테 안 맞는 이유](https://best-seller-zeta.vercel.app/read/bestseller-not-for-me.html): 모두가 좋다는 책이 재미없을 때 확인할 네 가지와 덮어도 되는 때를 이야기합니다.
+- [책이 오랜만이라면, 4주 다시 읽기 코스](https://best-seller-zeta.vercel.app/read/restart-reading.html): 얇고 끊어 읽기 쉬운 책으로 시작해 한 달 만에 소설 한 권을 끝내는 순서입니다.
+- [돈 공부 첫 책, 순서대로 고르기](https://best-seller-zeta.vercel.app/read/first-money-books.html): 태도, 기초, 제도의 순서로 읽는 돈 공부. 순위에 오른 책 가운데 여섯 권을 골랐습니다.
+- [오늘 기분에 맞는 소설 고르기](https://best-seller-zeta.vercel.app/read/novel-by-mood.html): 웃고 싶은 날, 울고 싶은 날, 아무 생각 없이 빠지고 싶은 날. 순위에 오른 소설을 기분으로 나눴습니다.
+- [집중이 안 될 때, 어떤 책부터 읽을까](https://best-seller-zeta.vercel.app/read/focus-books.html): 『도둑맞은 집중력』, 『도파민네이션』, 『원씽』의 관점 차이를 비교합니다.
+- [아이와 함께 읽을 책, 나이보다 이것부터](https://best-seller-zeta.vercel.app/read/with-kids.html): 순위에 오른 어린이·청소년 책을 고를 때 살필 점과 함께 읽는 방법입니다.
+- [필사책이 순위에 오른 이유와 시작하는 법](https://best-seller-zeta.vercel.app/read/copying-books.html): 손으로 옮겨 쓰는 책의 인기와, 준비물 하나로 시작하는 방법을 정리했습니다.
 
 ## 전체 데이터
 
-- [llms-full.txt](https://best-seller-zeta.vercel.app/llms-full.txt): 연도별 TOP50 전체 (순위, 제목, 저자, 출판사, 분야)
-- [소개 및 방법론](https://best-seller-zeta.vercel.app/about.html)
-
-## 인용 안내
-
-- 인용 예: "북타임, 2025년 연간 종합 베스트셀러 TOP50 (교보문고 자료 기준)"
+- [llms-full.txt](https://best-seller-zeta.vercel.app/llms-full.txt)
+- [자료와 정리 방법](https://best-seller-zeta.vercel.app/about.html)

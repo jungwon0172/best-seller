@@ -1,0 +1,6 @@
+var C="booktime-2bc7f2f0",A=["/","/offline.html","/books/","/find.html","/my.html","/2020.html","/2021.html","/2022.html","/2023.html","/2024.html","/2025.html","/2026.html","/assets/style.css?v=2bc7f2f0","/assets/app.js?v=2bc7f2f0","/assets/ads.js?v=2bc7f2f0","/assets/books.js?v=2bc7f2f0"];
+self.addEventListener("install",function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(A)}).then(function(){return self.skipWaiting()}))});
+self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x.indexOf("booktime-")===0&&x!==C}).map(function(x){return caches.delete(x)}))}).then(function(){return self.clients.claim()}))});
+self.addEventListener("fetch",function(e){var r=e.request,u=new URL(r.url);if(r.method!=="GET"||u.origin!==location.origin)return;
+if(r.mode==="navigate"){e.respondWith(fetch(r).then(function(x){if(x.ok&&!u.search){var y=x.clone();e.waitUntil(caches.open(C).then(function(c){return c.put(r,y)}))}return x}).catch(function(){return caches.match(r,{ignoreSearch:true}).then(function(x){return x||caches.match("/offline.html")})}))}
+else if(u.pathname.indexOf("/assets/")===0)e.respondWith(caches.match(r).then(function(x){return x||fetch(r)}))});

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>베스트셀러 두 해 비교 | 북타임</title>
+<meta name="description" content="두 해를 골라 계속 남은 책, 새로 들어온 책, 빠진 책과 분야 변화를 비교합니다.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0E0C09">
+<link rel="canonical" href="https://best-seller-zeta.vercel.app/compare.html">
+<meta name="naver-site-verification" content="525eacc23350114a6b98d58a679947ba41c5b834">
+<meta name="google-adsense-account" content="ca-pub-2557338953436433">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.json">
+<link rel="alternate" type="application/rss+xml" href="/rss.xml" title="북타임 읽을거리">
+<script>try{var d=document.documentElement,t=localStorage.getItem("booktime.theme");t=t?JSON.parse(t):matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";d.setAttribute("data-theme",t==="dark"?"dark":"light");if(localStorage.getItem("booktime.big")==="true")d.setAttribute("data-big","")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css?v=2bc7f2f0">
+<meta property="og:site_name" content="북타임"><meta property="og:locale" content="ko_KR"><meta property="og:type" content="website"><meta property="og:title" content="베스트셀러 두 해 비교 | 북타임"><meta property="og:description" content="두 해를 골라 계속 남은 책, 새로 들어온 책, 빠진 책과 분야 변화를 비교합니다."><meta property="og:url" content="https://best-seller-zeta.vercel.app/compare.html"><meta property="og:image" content="https://best-seller-zeta.vercel.app/og-default.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header"><div class="wrap header-inner"><a href="/" class="brand" aria-label="북타임 홈"><span class="brand-mark" aria-hidden="true">B</span>북타임</a>
+<nav class="site-nav" aria-label="주 메뉴"><a href="/#years">연도별</a><a href="/genre/">분야별</a><a href="/books/">책 찾기</a><a href="/read/">읽을거리</a><a href="/trend.html">트렌드</a></nav>
+<div class="tools"><button id="big" type="button" aria-pressed="false" aria-label="큰 글씨">가+</button><button id="theme" type="button">어둡게</button></div></div></header>
+<main id="main"><div class="wrap hero"><h1>두 해 비교하기</h1><p class="lead">해를 고르면 겹치는 책과 달라진 책을 바로 보여 드려요.</p><div class="row section" id="cmp"><label>앞의 해 <select class="field" id="ya"><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option selected>2021</option><option>2020</option></select></label><label>뒤의 해 <select class="field" id="yb"><option selected>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option><option>2020</option></select></label></div><div id="cmpout" aria-live="polite"></div><h2 style="margin-top:2rem">분야별 권수</h2><div class="tw"><table><thead><tr><th scope="col">분야</th><th scope="col" class="n" id="ha"></th><th scope="col" class="n" id="hb"></th><th scope="col" class="n">차이</th></tr></thead><tbody id="cmpt"></tbody></table></div><noscript>자바스크립트를 켜면 비교할 수 있어요.</noscript></div></main>
+<footer class="site-footer"><div class="wrap"><nav aria-label="연도별 베스트셀러"><a href="/2026.html">2026년</a><a href="/2025.html">2025년</a><a href="/2024.html">2024년</a><a href="/2023.html">2023년</a><a href="/2022.html">2022년</a><a href="/2021.html">2021년</a><a href="/2020.html">2020년</a></nav>
+<nav aria-label="사이트 안내"><a href="/steady.html">스테디셀러</a><a href="/authors.html">저자</a><a href="/publishers.html">출판사</a><a href="/compare.html">두 해 비교</a><a href="/find.html">책 골라주기</a><a href="/glossary.html">낱말 풀이</a><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="/privacy.html">개인정보처리방침</a><a href="/terms.html">이용약관</a></nav>
+<p>&copy; 2026 북타임 · 순위 자료는 교보문고 종합 베스트셀러(연간)를 바탕으로 정리했습니다. 북타임은 교보문고와 제휴 관계가 없는 독립 사이트입니다.</p></div></footer>
+<nav class="tabbar" aria-label="빠른 메뉴"><a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span>홈</span></a><a href="/#years"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v15H4zM4 10h16M8 3v4M16 3v4"/></svg><span>연도</span></a><a href="/books/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><span>찾기</span></a><a href="/my.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4v18H5zM9 3h4v18H9zM14 4l4-1 3 17-4 1z"/></svg><span>내 책장</span></a></nav>
+<script src="/assets/books.js?v=2bc7f2f0" defer></script><script src="/assets/ads.js?v=2bc7f2f0" defer></script><script src="/assets/app.js?v=2bc7f2f0" defer></script>
+</body>
+</html>
